@@ -1,6 +1,3 @@
-yukicpl自述文件 -yukicpl Readme-
-
----
 ### 簡単な紹介
 yukicplは @hatsuyuki280 が開発した Linux 系サーバー関連の管理パネルです。  
 名前の由来は少し中二病ぽいけど自分のユーザー名の hatsuyuki の yuki とコントロールパネルの略称の cpl で組立たものです。
