@@ -79,20 +79,20 @@ yukicplは @hatsuyuki280 が開発した Linux 系サーバー関連の管理パ
 ---
 
 ### クイックスタート (本体未完成のため、下記内容使用不可)
-もしどう使うか迷うなら、[install.sh](https://github.com/hatsuyuki280/yukicpl/blob/master/MISC/install.sh)からご体験ください。  
+もしどう使うか迷うなら、[installer.sh](https://github.com/hatsuyuki280/yukicpl/blob/master/installer.sh)からご体験ください。  
 またはこちらのコマンドを実行してください：
 ```
 ## 警告：このコマンドはユーザー、またはrootのパスワードを要求され、rootとして実行する。本実行前に install.sh の内容をよく確認してからご利用ください。
 ## 中身の日本語化はまだ終わっていない。
-sudo su -c "bash <(wget -qO- https://yukicpl.moeyuki.works/dist/etc/misc/install_jp.sh)"
+sudo su -c "bash <(wget -qO- https://yukicpl.moeyuki.works/installer.sh)"
 ```
-上のコマンドを実行することで[yukicpl.sh](https://github.com/hatsuyuki280/yukicpl/blob/master/MISC/yukicpl.sh)をダウンロードされます。  
+上のコマンドを実行することで[yukicpl.sh](https://github.com/hatsuyuki280/yukicpl/blob/master/installer.sh)をダウンロードされます。  
 これから新しい機能を使う度に必要なパーツだけ自動でダウンロードできます。
 どうしても一括で全部ダウンロードして欲しいなら、以下のコマンドを実行してください：
 ```
 ## 警告：このコマンドはユーザー、またはrootのパスワードを要求され、rootとして実行する。本実行前に install.sh の内容をよく確認してからご利用ください。
 ## 中身の日本語化はまだ終わっていない。
-sudo su -c "bash <(wget -qO- https://yukicpl.moeyuki.works/dist/etc/misc/install_full_jp.sh)"
+sudo su -c "FULL_INSTALL=true bash <(wget -qO- https://yukicpl.moeyuki.works/installer.sh)"
 ```
 インストールが終わったら、以下のように表示が出てくる：
 ```インストール完了しました。ターミナルで「yukicpl」を入力すれば実行できる。```
@@ -129,12 +129,12 @@ sudo su -c "bash <(wget -qO- https://yukicpl.moeyuki.works/dist/etc/misc/install
 （「ワンキー退職」では日本語の語源がないため、そのまま訳した。
 実はrm -rfやdrop databaseなどのヤバいコマンドを使っているので、判断せず、すべて管理できるデータを削除し、実行したらすぐ退職届を書くならまだ間に合えるというミームです。）
 
-正文に戻る、このコントロールパネルをリムーブするなら[uninstall.sh](https://github.com/hatsuyuki280/yukicpl/blob/master/MISC/uninstall.sh)を使ってください。  
+正文に戻る、このコントロールパネルをリムーブするなら[uninstall.sh](https://github.com/hatsuyuki280/yukicpl/blob/master/uninstall.sh)を使ってください。  
 またはこちらのコマンドを実行してください：
 ```
 ## 警告：このコマンドはユーザー、またはrootのパスワードを要求され、rootとして実行する。本実行前に uninstall.sh の内容をよく確認してからご利用ください。
 ## このスクリプトは文字列 yukicpl を含めたすべてのプロセスを中止するので、リスクを避けるために、プロセスを中止しますか？を聞かれたら、確実に表示したプロセスリストを確認してください。
-sudo su -c "bash <(wget -qO- https://yukicpl.moeyuki.works/dist/etc/misc/uninstall_jp.sh)"
+sudo su -c "bash <(wget -qO- https://yukicpl.moeyuki.works/uninstall.sh)"
 ```
 実行したらウイザードをしたがって、アンインストールプロセスを完成させてください。  
 **重要**
